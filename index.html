@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Zaproszenie</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+    <h1 id="opis">Uzupełnij swoje dane</h1>
+    <form>
+        <fieldset>
+            <legend>Dane</legend>
+            <label>Imie</label> <input type="text" id="imie" pattern="^[A-Z][a-ząćęłśóśżź]{2,}$" required><br><br>
+            <label>Nazwisko</label> <input type="text" id="nazwisko" pattern="^[A-ZĆŚŻŹŁ][a-ząćęłśóśżź]{4,}$" required><br><br>
+            <label>Wiek</label>
+            <div id="wiek">
+                <input type="range" min="1" max="120" step="1" value="10" id="wiekRange" oninput="wiek()"> 
+                <span id="wiekKontrolka">10</span>
+            </div><br>
+            <label>Wielkość miejscowości</label> <br>
+            <label>&lt; 50k</50k></label><input type="radio" name="wielkoscMiasta" checked value="Grudziądz"><br>
+            <label>&gt; 50k &lt; 200k</50k></label><input type="radio" name="wielkoscMiasta" value="Bydgoszcz"><br>
+            <label>&gt; 200k</50k></label><input type="radio" name="wielkoscMiasta" value="Warszawa"><br><br>
+            <label>Dzisiejsza data</label> <input type="date" id="data" disabled>
+        </fieldset>
+        <input type="submit" value="Zatwierdź">
+    </form>
+    <div id="zaproszenie"></div>
+    <script src="zaproszenie.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+body {
+    width: 700px;
+}
+
+form {
+    width: 350px;
+}
+
+form input {
+    float: right;
+}
+
+form label {
+    margin-left: 40px;
+}
+
+#wiek {
+    margin-left: 150px;
+    display: flex;
+    flex-direction: row;
+}
+
+#wiek input:hover, input[type="radio"]:hover, input[type="text"]:hover {
+    cursor: pointer;
+    background-color: beige;
+    transition: 0.5s ease-in-out;
+    border-radius: 3px;
+}
+
+input[type="submit"]{
+    margin-left: 130px;
+    float: none;
+    background-color: beige;
+    padding: 10px;
+    border: 3px solid black;
+    border-radius:12px;
+}
+
+input[type="submit"]:hover {
+    cursor: pointer;
+}
+
+#zaproszenie {
+    display: none;
+}
+
+#doKogo {
+    float: left;
+}
+
+#odKogo {
+    float: right;
+}
